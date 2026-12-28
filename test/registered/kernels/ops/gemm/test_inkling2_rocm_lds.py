@@ -13,7 +13,7 @@ from triton.compiler import ASTSource
 from sglang.kernels.ops.gemm import inkling2_linear as linear
 from sglang.test.ci.ci_register import register_cpu_ci
 
-register_cpu_ci(est_time=20, suite="base-a-test-cpu")
+register_cpu_ci(est_time=9, suite="base-a-test-cpu")
 
 pytestmark = pytest.mark.skipif(
     "amd" not in backends, reason="Triton was built without the AMD backend"

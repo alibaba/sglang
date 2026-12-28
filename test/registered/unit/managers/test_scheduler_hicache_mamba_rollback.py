@@ -28,7 +28,7 @@ from sglang.srt.runtime_context import get_context
 from sglang.srt.session.session_controller import Session
 from sglang.srt.session.streaming_session import SessionSlot, StreamingSession
 
-register_cpu_ci(est_time=5, suite="base-a-test-cpu")
+register_cpu_ci(est_time=3, suite="base-a-test-cpu")
 
 
 class TestSchedulerHiCacheMambaRollback(CustomTestCase):

@@ -24,7 +24,7 @@ with patch.dict(
 ):
     from sglang.srt.layers.attention.xpu_backend import XPUAttentionBackend
 
-register_cpu_ci(est_time=5, suite="base-a-test-cpu")
+register_cpu_ci(est_time=2, suite="base-a-test-cpu")
 
 
 class TestXpuBackendHostSeqLens(unittest.TestCase):

@@ -6,7 +6,7 @@ import sglang.kernels.ops.layernorm.hy4_ihc as hy4_ihc
 from sglang.srt.environ import envs
 from sglang.test.ci.ci_register import register_cpu_ci
 
-register_cpu_ci(est_time=5, suite="base-a-test-cpu")
+register_cpu_ci(est_time=1, suite="base-a-test-cpu")
 
 
 def test_ihc_policy_threshold_and_mode_scope():
